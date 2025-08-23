@@ -1,7 +1,8 @@
 <dependencies>
     <dependency>
-        <groupId>com.sedmelluq</groupId>
+        <groupId>com.dawgcodes</groupId>
         <artifactId>lavaplayer</artifactId>
-        <version>1.3.77</version> <!-- oder neueste Version -->
+        <version>1.3.77</version>
     </dependency>
 </dependencies>
+
